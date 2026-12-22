@@ -88,7 +88,7 @@ def same_size(df):
 
 def sorted_counts(tokens):
     #counts of each token sorted by descending freq, returned as a numpy array
-    return np.array(sorted(Counter(tokens).values(), reverse=True, dtype=float))
+    return np.array(sorted(Counter(tokens).values(), reverse=True), dtype=float)
 
 def ls_alpha(counts, rmax=None):
     c = np.asarray(counts, float)
