@@ -104,3 +104,18 @@ Where I used ai:
 
 Where I used ai:
 - Claude wrote the baseline changes.
+
+22 December 2026
+
+- Wrote src/compare_alpha.py: compares how much alpha changes between languages (0.305) and between tokenizations (0.217). Without Turkish: 0.156 and 0.207.
+- Ran src/rmax_comparison.py for all 5 languages. Alpha is outside its CI in 29/35 cases with all words, 19/35 with top 1000, 0/35 with top 500.
+- Updated my answer to the languages vs tokenizations question.
+
+Where I used ai:
+-Checking my notes against the result tables.
+
+23 December 2026
+- Wrote src/lognormal_test.py: compares power law and lognormal for all 35 texts. 26 undecided, 7 lognormal, 2 power law (with fit warnings).
+
+Where i used Ai:
+-Guide while writing the lognormal test.
