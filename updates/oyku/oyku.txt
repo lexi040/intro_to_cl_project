@@ -113,3 +113,9 @@ Where I used ai:
 
 Where I used ai:
 -Checking my notes against the result tables.
+
+23 December 2026
+- Wrote src/lognormal_test.py: compares power law and lognormal for all 35 texts. 26 undecided, 7 lognormal, 2 power law (with fit warnings).
+
+Where i used Ai:
+-Guide while writing the lognormal test.
