@@ -16,7 +16,7 @@ def brown_docs():
     return docs
 
 
-def brown_genres():
+def brown_genres(): #order by genre
     """returns a list of 500 genres aligned with brown_docs().
     genres[i] is the genre of the document docs[i].
     """
@@ -25,3 +25,11 @@ def brown_genres():
         for f in brown.fileids(categories=g):
             genres.append(g)
     return genres
+
+
+
+#this file loads Brown from NLTK, the function brown_docs() returns 500 docs 
+# brown_genres() returns the 500 docs aligned.
+## "aligned" means that index i from brown_genres() matches the same document that index i from brown_docs()
+## if brown_docs()[7] is document number 8 from Brown (in the order group by genre)
+## then brown_genre()[7] is the genre od that same document.
