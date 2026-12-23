@@ -115,7 +115,12 @@ Where I used ai:
 -Checking my notes against the result tables.
 
 23 December 2026
-- Wrote src/lognormal_test.py: compares power law and lognormal for all 35 texts. 26 undecided, 7 lognormal, 2 power law (with fit warnings).
 
-Where i used Ai:
--Guide while writing the lognormal test.
+- Wrote seed_test.py: 8 seeds for the bootstrap on en ws_raw and fi bpe8000. The CI limits change by at most 0.0013.
+- Wrote lognormal_test.py: compares power law and lognormal for all 35 texts. 
+- Fixed the end point in heaps.py: the curve now ends at 981,716 words and 40,234 types. Before, it missed the last 716 words.
+- Added src/heaps_fit.py: k and beta for the three reading orders. By genre 32.06 and 0.518, random documents 29-48 and 0.489-0.527 (10 seeds), random words 86.29 and 0.447.
+- Added src/test_heaps.py (test 2)
+
+Where I used ai:
+-Guide while writing the lognormal test, claude taught me step by step how to write heaps problems.
