@@ -30,3 +30,37 @@ tok_no_tr = no_tr.max(axis=1) - no_tr.min(axis=1)
 
 print("mean between languages, no Turkish:", round(lang_no_tr.mean(), 3))
 print("mean between tokenizations, no Turkish:", round(tok_no_tr.mean(), 3))
+
+
+"""
+compilation log
+
+(intro_cl) lexi@lexi-Yoga-7-14IRL8:~/m1-s1/intro to cl/intro_to_cl_project$ python3 -m src.partA.compare_alpha
+scheme    bpe2000  bpe32000  bpe8000  spacy  ws_lower  ws_raw   xlmr
+language                                                            
+de          0.873     1.077    1.060  1.048     1.034   1.016  0.939
+en          0.949     1.108    1.104  1.094     1.096   1.069  1.022
+fi          0.735     1.017    0.895  0.959     0.965   0.961  0.813
+fr          0.911     1.090    1.061  1.047     1.065   1.029  0.960
+tr          0.622     0.881    0.735  0.802     0.783   0.759  0.716
+scheme
+bpe2000     0.327
+bpe32000    0.226
+bpe8000     0.369
+spacy       0.291
+ws_lower    0.313
+ws_raw      0.309
+xlmr        0.305
+dtype: float64
+mean between languages: 0.306
+language
+de    0.204
+en    0.159
+fi    0.282
+fr    0.180
+tr    0.260
+dtype: float64
+mean between tokenizations: 0.217
+mean between languages, no Turkish: 0.156
+mean between tokenizations, no Turkish: 0.206
+"""

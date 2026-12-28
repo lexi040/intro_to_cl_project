@@ -9,7 +9,7 @@ from src.partA.analysis import get_word_frequencies, plot_zipf
 
 MODEL_DIR = CACHE_DIR / "spm_models"
 MODEL_DIR.mkdir(parents=True, exist_ok=True)
-dataset = read_bible()  
+ 
 
 def train_bpe(verses, language, vocab_size):
     #turn token list into file to fir sentencepiece trainer

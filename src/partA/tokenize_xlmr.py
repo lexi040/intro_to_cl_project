@@ -2,13 +2,9 @@ from src.partA.data_processing import read_bible, align_verses
 from transformers import AutoTokenizer
 from src.partA.config import XLMR_MODEL
 import json
-from src.partA.config import CACHE_DIR, LANGUAGES
+#from src.partA.config import CACHE_DIR, LANGUAGES
 from src.partA.analysis import get_word_frequencies, plot_zipf
-
-def save_tokens(language, scheme, per_verse_lists):
-    path = CACHE_DIR / f"{language}_{scheme}.json"
-    with open(path, "w", encoding = "utf-8") as f:
-        json.dump(per_verse_lists, f, ensure_ascii=False)
+from src.partA.cache_io import save_tokens
 
 tokenizer = AutoTokenizer.from_pretrained(XLMR_MODEL)
 

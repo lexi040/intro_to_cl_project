@@ -3,7 +3,8 @@ from pathlib import Path
 SEED = 42
 
 #makes path relative to the repo root directory=> works regardless of where the script is run from
-ROOT = Path(__file__).resolve().parent.parent
+#actually noy sure hbcjbcjs
+ROOT = Path(__file__).resolve().parent.parent.parent
 DATA_DIR = ROOT / "data"
 CORPUS_DIR = DATA_DIR / "bible-corpus" / "bibles"   
 CACHE_DIR = ROOT / "cache"

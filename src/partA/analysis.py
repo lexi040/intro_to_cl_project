@@ -5,7 +5,7 @@ import matplotlib.pyplot as plt
 from pathlib import Path
 import pandas as pd
 from collections import Counter
-from src.partA.config import LANGUAGES , OPTIONS
+from src.partA.config import LANGUAGES , OPTIONS, FIG_DIR
 from src.partA.cache_io import load_tokens
 import numpy as np
 from scipy.stats import linregress
@@ -26,7 +26,8 @@ def plot_zipf(rank_frequency_distribution, language, sp = False, size = None):
     #scalable i would like to say should work for both sentencepiece bpe tokenizer w mutiple vocab sizes and roberta and spacy tokenizers
     plt.figure(figsize=(7, 7))
     for scheme_name, tokens in rank_frequency_distribution.items():
-        if isinstance(tokens[0], str) and isinstance(tokens, list):
+        #switched order of check first if the list is empty then check if the first element is a string to avoid IndexError
+        if isinstance(tokens, list) and isinstance(tokens[0], str):
             dist = get_word_frequencies(tokens)
         else:
             dist = tokens
@@ -44,9 +45,9 @@ def plot_zipf(rank_frequency_distribution, language, sp = False, size = None):
     plt.legend()
     plt.grid(True)
     if sp and size is not None:
-        filename = (f"cache/zipf_{language}_bpe{size}.png")
+        filename = FIG_DIR / f"zipf_{language}_bpe{size}.png"
     else:
-        filename = (f"cache/zipf_{language}.png")
+        filename = FIG_DIR / f"zipf_{language}.png"
     Path(filename).parent.mkdir(parents=True, exist_ok=True)
     plt.savefig(filename, bbox_inches='tight')
     plt.close()

@@ -40,3 +40,8 @@ https://sentencepiece.org/concept/bpe-dropout/
 - run rmax_comparison for all other languages 
 - 500 as rmax needs better justification 
 - choose maybe after comparing all languages and tokenization methods and recheck sample size
+
+
+- crisis because verses arent aligneddddddd
+- retesting 
+- retokenizing with roberta and spacey and trying to realign 

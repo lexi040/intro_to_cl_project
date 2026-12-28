@@ -1,7 +1,6 @@
 import json
-from pathlib import Path
+from src.partA.config import CACHE_DIR
  
-CACHE_DIR = Path("cache")
 CACHE_DIR.mkdir(parents=True, exist_ok=True)
 def save_tokens(language, scheme, per_verse_lists):
     path = CACHE_DIR / f"{language}_{scheme}.json"

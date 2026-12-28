@@ -163,3 +163,125 @@ if __name__ == "__main__":
                          "xmin", "mle_alpha", "mle_low", "mle_high"])  # header
         writer.writerows(rows)                                         # one row per combination
     print("saved", out_file)
+
+"""
+compile log
+
+(intro_cl) lexi@lexi-Yoga-7-14IRL8:~/m1-s1/intro to cl/intro_to_cl_project$ python3 -m src.partA.midway_alignment_test
+en {'ws_raw': 7446, 'ws_lower': 7446, 'spacy': 7446, 'xlmr': 7446, 'bpe2000': 7446, 'bpe8000': 7446, 'bpe32000': 7446, 'bigram_spacy': 7446, 'bigram_xlmr': 7446, 'bigram_bpe2000': 7446, 'bigram_bpe8000': 7446, 'bigram_bpe32000': 7446, 'random_ws_raw': 7446, 'random_ws_lower': 7446, 'random_spacy': 7446, 'random_xlmr': 7446, 'random_bpe2000': 7446, 'random_bpe8000': 7446, 'random_bpe32000': 7446}
+fr {'ws_raw': 7446, 'ws_lower': 7446, 'spacy': 7446, 'xlmr': 7446, 'bpe2000': 7446, 'bpe8000': 7446, 'bpe32000': 7446, 'bigram_spacy': 7446, 'bigram_xlmr': 7446, 'bigram_bpe2000': 7446, 'bigram_bpe8000': 7446, 'bigram_bpe32000': 7446, 'random_ws_raw': 7446, 'random_ws_lower': 7446, 'random_spacy': 7446, 'random_xlmr': 7446, 'random_bpe2000': 7446, 'random_bpe8000': 7446, 'random_bpe32000': 7446}
+de {'ws_raw': 7446, 'ws_lower': 7446, 'spacy': 7446, 'xlmr': 7446, 'bpe2000': 7446, 'bpe8000': 7446, 'bpe32000': 7446, 'bigram_spacy': 7446, 'bigram_xlmr': 7446, 'bigram_bpe2000': 7446, 'bigram_bpe8000': 7446, 'bigram_bpe32000': 7446, 'random_ws_raw': 7446, 'random_ws_lower': 7446, 'random_spacy': 7446, 'random_xlmr': 7446, 'random_bpe2000': 7446, 'random_bpe8000': 7446, 'random_bpe32000': 7446}
+fi {'ws_raw': 7446, 'ws_lower': 7446, 'spacy': 7446, 'xlmr': 7446, 'bpe2000': 7446, 'bpe8000': 7446, 'bpe32000': 7446, 'bigram_spacy': 7446, 'bigram_xlmr': 7446, 'bigram_bpe2000': 7446, 'bigram_bpe8000': 7446, 'bigram_bpe32000': 7446, 'random_ws_raw': 7446, 'random_ws_lower': 7446, 'random_spacy': 7446, 'random_xlmr': 7446, 'random_bpe2000': 7446, 'random_bpe8000': 7446, 'random_bpe32000': 7446}
+tr {'ws_raw': 7446, 'ws_lower': 7446, 'spacy': 7446, 'xlmr': 7446, 'bpe2000': 7446, 'bpe8000': 7446, 'bpe32000': 7446, 'bigram_spacy': 7446, 'bigram_xlmr': 7446, 'bigram_bpe2000': 7446, 'bigram_bpe8000': 7446, 'bigram_bpe32000': 7446, 'random_ws_raw': 7446, 'random_ws_lower': 7446, 'random_spacy': 7446, 'random_xlmr': 7446, 'random_bpe2000': 7446, 'random_bpe8000': 7446, 'random_bpe32000': 7446}
+(intro_cl) lexi@lexi-Yoga-7-14IRL8:~/m1-s1/intro to cl/intro_to_cl_project$ python3 -m src.partA.bootstrap
+Calculating best minimal value for power law fit
+Fitting xmin: 100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 259/259 [00:00<00:00, 2017.36it/s]
+en ws_raw 1.069 1.059 1.072 | mle 1.22 1.141 1.178 xmin 3.0
+Calculating best minimal value for power law fit
+Fitting xmin: 100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 258/258 [00:00<00:00, 2288.85it/s]
+en ws_lower 1.096 1.086 1.099 | mle 1.22 1.146 1.179 xmin 3.0
+Calculating best minimal value for power law fit
+Fitting xmin: 100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 266/266 [00:00<00:00, 2969.92it/s]
+en spacy 1.094 1.085 1.099 | mle 1.33 1.284 1.397 xmin 9.0
+Calculating best minimal value for power law fit
+Fitting xmin: 100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 328/328 [00:00<00:00, 3437.64it/s]
+en xlmr 1.022 1.014 1.026 | mle 1.008 0.988 1.16 xmin 120.0
+Calculating best minimal value for power law fit
+Fitting xmin: 100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 328/328 [00:00<00:00, 4320.01it/s]
+en bpe2000 0.949 0.942 0.953 | mle 1.077 0.995 1.079 xmin 21.0
+Calculating best minimal value for power law fit
+Fitting xmin: 100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 276/276 [00:00<00:00, 2987.66it/s]
+en bpe8000 1.104 1.095 1.108 | mle 1.362 1.292 1.35 xmin 4.0
+Calculating best minimal value for power law fit
+Fitting xmin: 100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 276/276 [00:00<00:00, 2965.65it/s]
+en bpe32000 1.108 1.1 1.112 | mle 1.178 1.156 1.404 xmin 38.0
+Calculating best minimal value for power law fit
+Fitting xmin: 100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 239/239 [00:00<00:00, 1673.09it/s]
+fr ws_raw 1.029 1.019 1.033 | mle 1.089 1.02 1.097 xmin 3.0
+Calculating best minimal value for power law fit
+Fitting xmin: 100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 234/234 [00:00<00:00, 1630.73it/s]
+fr ws_lower 1.065 1.055 1.069 | mle 1.087 1.013 1.11 xmin 4.0
+Calculating best minimal value for power law fit
+Fitting xmin: 100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 258/258 [00:00<00:00, 2252.13it/s]
+fr spacy 1.047 1.038 1.052 | mle 1.207 1.163 1.213 xmin 5.0
+Calculating best minimal value for power law fit
+Fitting xmin: 100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 354/354 [00:00<00:00, 3166.67it/s]
+fr xlmr 0.96 0.954 0.964 | mle 1.055 0.932 1.086 xmin 45.0
+Calculating best minimal value for power law fit
+Fitting xmin: 100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 361/361 [00:00<00:00, 4350.39it/s]
+fr bpe2000 0.911 0.905 0.914 | mle 0.986 0.918 1.005 xmin 50.0
+Calculating best minimal value for power law fit
+Fitting xmin: 100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 301/301 [00:00<00:00, 2728.01it/s]
+fr bpe8000 1.061 1.053 1.065 | mle 1.157 1.103 1.149 xmin 3.0
+Calculating best minimal value for power law fit
+Fitting xmin: 100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 287/287 [00:00<00:00, 2391.93it/s]
+fr bpe32000 1.09 1.083 1.096 | mle 1.255 1.213 1.254 xmin 5.0
+Calculating best minimal value for power law fit
+Fitting xmin: 100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 251/251 [00:00<00:00, 2839.09it/s]
+de ws_raw 1.016 1.005 1.018 | mle 1.146 1.066 1.096 xmin 3.0
+Calculating best minimal value for power law fit
+Fitting xmin: 100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 241/241 [00:00<00:00, 2889.48it/s]
+de ws_lower 1.034 1.023 1.037 | mle 1.155 1.075 1.104 xmin 3.0
+Calculating best minimal value for power law fit
+Fitting xmin: 100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 254/254 [00:00<00:00, 3527.74it/s]
+de spacy 1.048 1.038 1.051 | mle 1.253 1.151 1.26 xmin 5.0
+Calculating best minimal value for power law fit
+Fitting xmin: 100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 340/340 [00:00<00:00, 5067.80it/s]
+de xlmr 0.939 0.934 0.945 | mle 0.968 0.933 1.01 xmin 78.0
+Calculating best minimal value for power law fit
+Fitting xmin: 100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 358/358 [00:00<00:00, 7098.94it/s]
+de bpe2000 0.873 0.866 0.876 | mle 1.028 0.853 1.044 xmin 26.0
+Calculating best minimal value for power law fit
+Fitting xmin: 100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 279/279 [00:00<00:00, 4418.04it/s]
+de bpe8000 1.06 1.05 1.063 | mle 1.143 1.093 1.127 xmin 5.0
+Calculating best minimal value for power law fit
+Fitting xmin: 100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 273/273 [00:00<00:00, 4135.30it/s]
+de bpe32000 1.077 1.067 1.08 | mle 1.254 1.168 1.248 xmin 5.0
+Calculating best minimal value for power law fit
+Fitting xmin: 100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 195/195 [00:00<00:00, 2093.81it/s]
+/home/lexi/miniforge3/envs/intro_cl/lib/python3.11/site-packages/powerlaw/distributions.py:743: OptimizeWarning: Initial guess is not within the specified bounds
+  result = scipy.optimize.minimize(fit_function,
+fi ws_raw 0.961 0.945 0.963 | mle 0.916 0.879 0.957 xmin 1.0
+Calculating best minimal value for power law fit
+Fitting xmin: 100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 194/194 [00:00<00:00, 2117.41it/s]
+/home/lexi/miniforge3/envs/intro_cl/lib/python3.11/site-packages/powerlaw/distributions.py:743: OptimizeWarning: Initial guess is not within the specified bounds
+  result = scipy.optimize.minimize(fit_function,
+fi ws_lower 0.965 0.95 0.968 | mle 0.916 0.881 0.969 xmin 1.0
+Calculating best minimal value for power law fit
+Fitting xmin: 100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 213/213 [00:00<00:00, 2743.98it/s]
+fi spacy 0.959 0.947 0.963 | mle 1.065 0.968 0.997 xmin 2.0
+Calculating best minimal value for power law fit
+Fitting xmin: 100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 356/356 [00:00<00:00, 5480.07it/s]
+fi xlmr 0.813 0.805 0.816 | mle 0.922 0.79 0.943 xmin 57.0
+Calculating best minimal value for power law fit
+Fitting xmin: 100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 383/383 [00:00<00:00, 7736.97it/s]
+fi bpe2000 0.735 0.73 0.739 | mle 0.895 0.564 0.922 xmin 43.0
+Calculating best minimal value for power law fit
+Fitting xmin: 100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 242/242 [00:00<00:00, 4035.10it/s]
+fi bpe8000 0.895 0.884 0.897 | mle 0.851 0.827 0.881 xmin 16.0
+Calculating best minimal value for power law fit
+Fitting xmin: 100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 220/220 [00:00<00:00, 2740.63it/s]
+fi bpe32000 1.017 1.005 1.02 | mle 1.071 0.972 1.0 xmin 2.0
+Calculating best minimal value for power law fit
+Fitting xmin: 100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 183/183 [00:00<00:00, 1863.18it/s]
+tr ws_raw 0.759 0.747 0.763 | mle 0.963 0.849 0.888 xmin 1.0
+Calculating best minimal value for power law fit
+Fitting xmin: 100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 187/187 [00:00<00:00, 1856.41it/s]
+tr ws_lower 0.783 0.771 0.787 | mle 0.978 0.867 0.91 xmin 1.0
+Calculating best minimal value for power law fit
+Fitting xmin: 100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 197/197 [00:00<00:00, 2005.94it/s]
+tr spacy 0.802 0.789 0.805 | mle 0.99 0.904 0.931 xmin 3.0
+Calculating best minimal value for power law fit
+Fitting xmin: 100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 340/340 [00:00<00:00, 5487.60it/s]
+tr xlmr 0.716 0.71 0.719 | mle 0.802 0.644 0.825 xmin 61.0
+Calculating best minimal value for power law fit
+Fitting xmin: 100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 385/385 [00:00<00:00, 4947.30it/s]
+tr bpe2000 0.622 0.617 0.626 | mle 0.562 0.543 0.655 xmin 265.0
+Calculating best minimal value for power law fit
+Fitting xmin: 100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 236/236 [00:00<00:00, 4036.77it/s]
+tr bpe8000 0.735 0.725 0.738 | mle 0.733 0.703 0.763 xmin 38.0
+Calculating best minimal value for power law fit
+Fitting xmin: 100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 199/199 [00:00<00:00, 2402.39it/s]
+tr bpe32000 0.881 0.869 0.884 | mle 0.989 0.907 0.936 xmin 3.0
+saved bootstrap_alpha.csv
+"""

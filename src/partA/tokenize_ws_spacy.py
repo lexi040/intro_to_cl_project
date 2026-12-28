@@ -8,6 +8,7 @@ from src.partA.config import SPACY_MODELS, CACHE_DIR
 import json
 import spacy
 from src.partA.analysis import get_word_frequencies, plot_zipf
+from src.partA.cache_io import save_tokens
 
 def tokenize_ws_raw(verses):
     """
@@ -57,14 +58,6 @@ def tokenize_spacy(verses, language):
                 tokens.append(lowercase(t.text, language))
         result.append(tokens)
     return result
-
-def save_tokens(language, scheme, per_verse_lists):
-    """
-    Saves a list of tokenized verses to cache/{language}_{scheme}.json.
-    """
-    path = CACHE_DIR / f"{language}_{scheme}.json"
-    with open(path, "w", encoding="utf-8") as f:
-        json.dump(per_verse_lists, f, ensure_ascii=False)
 
 if __name__ == "__main__":
     corpus = align_verses(read_bible())

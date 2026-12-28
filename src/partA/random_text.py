@@ -54,3 +54,22 @@ if __name__ == "__main__":
         rand_flat = [t for v in fake_verses for t in v]
         print(f"{language}: real={len(real_flat)} random={len(rand_flat)} "
                         f"ratio={len(rand_flat)/len(real_flat):.3f}")
+
+
+"""
+compilation log
+
+(intro_cl) lexi@lexi-Yoga-7-14IRL8:~/m1-s1/intro to cl/intro_to_cl_project$ python3 -m src.partA.random_text
+[transformers] PyTorch was not found. Models won't be available and only tokenizers, configuration and file/data utilities can be used.
+language = 'en'
+en: real=180731 random=180731 ratio=1.000
+language = 'fr'
+fr: real=176059 random=176059 ratio=1.000
+language = 'de'
+de: real=169214 random=169214 ratio=1.000
+language = 'fi'
+fi: real=135151 random=135151 ratio=1.000
+language = 'tr'
+tr: real=113979 random=113979 ratio=1.000
+
+"""
