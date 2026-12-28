@@ -12,10 +12,10 @@ Run from the project root: python src/rmax_comparison.py
 import random
 from collections import Counter
 import matplotlib.pyplot as plt
-from config import OPTIONS, SEED, FIG_DIR
-from cache_io import load_tokens
-from analysis import ls_alpha
-from bootstrap import bootstrap_alpha
+from src.partA.config import OPTIONS, SEED, FIG_DIR
+from src.partA.cache_io import load_tokens
+from src.partA.analysis import ls_alpha
+from src.partA.bootstrap import bootstrap_alpha
 
 LANGUAGE = "en"
 N_BOOT = 1000                   

@@ -19,11 +19,11 @@ import sys
 import numpy as np
 import csv
 import powerlaw
-from mle_alpha import mle_alpha
-from config import SEED, LANGUAGES, OPTIONS, CACHE_DIR
-from cache_io import load_tokens
+from src.partA.mle_alpha import mle_alpha
+from src.partA.config import SEED, LANGUAGES, OPTIONS, CACHE_DIR
+from src.partA.cache_io import load_tokens
 from collections import Counter
-from analysis import ls_alpha
+from src.partA.analysis import ls_alpha
 
 # Number of top ranks used for the least squares fit.
 # 500 keeps every language x tokenization out of the noisy rare-word tail

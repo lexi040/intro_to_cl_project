@@ -1,4 +1,4 @@
-from src.config import *
+from src.partA.config import *
 import spacy, sentencepiece, transformers, powerlaw
 
 for code, fname in LANGUAGES.items():

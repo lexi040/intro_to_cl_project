@@ -1,9 +1,9 @@
 import os
 import numpy as np
 
-from src.brown_loader import brown_docs
-from src.heaps import heaps
-from src.reading_orders import order_grouped, order_random_docs, order_random_tokens
+from src.partB.brown_loader import brown_docs
+from src.partB.heaps import heaps
+from src.partB.reading_orders import order_grouped, order_random_docs, order_random_tokens
 
 SEED = 42
 N_SEEDS = 10          # seeds 42..51 for random docs

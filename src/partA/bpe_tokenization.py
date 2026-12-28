@@ -1,11 +1,11 @@
 import sentencepiece as spm
 
-from config import CACHE_DIR, BPE_VOCAB_SIZES, LANGUAGES    
-from cache_io import save_tokens
-from data_processing import read_bible, align_verses
+from src.partA.config import CACHE_DIR, BPE_VOCAB_SIZES, LANGUAGES    
+from src.partA.cache_io import save_tokens
+from src.partA.data_processing import read_bible, align_verses
 
 
-from analysis import get_word_frequencies, plot_zipf
+from src.partA.analysis import get_word_frequencies, plot_zipf
 
 MODEL_DIR = CACHE_DIR / "spm_models"
 MODEL_DIR.mkdir(parents=True, exist_ok=True)

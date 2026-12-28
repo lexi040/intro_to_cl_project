@@ -12,8 +12,8 @@ Run from the project root: python src/figures.py
 
 from collections import Counter
 import matplotlib.pyplot as plt
-from config import OPTIONS, FIG_DIR, LANGUAGES
-from cache_io import load_tokens
+from src.partA.config import OPTIONS, FIG_DIR, LANGUAGES
+from src.partA.cache_io import load_tokens
 
 
 def rank_frequency(verses):

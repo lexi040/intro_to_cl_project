@@ -3,11 +3,11 @@ Whitespace and spaCy tokenizers for the aligned verses of all 5 languages.
 Saves ws_raw, ws_lower and spacy token files to the cache.
 """
 
-from data_processing import read_bible, align_verses
-from config import SPACY_MODELS, CACHE_DIR
+from src.partA.data_processing import read_bible, align_verses
+from src.partA.config import SPACY_MODELS, CACHE_DIR
 import json
 import spacy
-from analysis import get_word_frequencies, plot_zipf
+from src.partA.analysis import get_word_frequencies, plot_zipf
 
 def tokenize_ws_raw(verses):
     """

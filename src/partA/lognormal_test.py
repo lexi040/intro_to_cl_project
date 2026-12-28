@@ -1,7 +1,7 @@
 from collections import Counter
 import powerlaw
-from cache_io import load_tokens
-from config import LANGUAGES, OPTIONS
+from src.partA.cache_io import load_tokens
+from src.partA.config import LANGUAGES, OPTIONS
 
 for language in LANGUAGES:
     for scheme in OPTIONS:

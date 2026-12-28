@@ -1,5 +1,8 @@
-from config import CACHE_DIR, LANGUAGES, OPTIONS
-from cache_io import load_tokens
+"""Computes α by MLE, plus token count, vocabulary size and hapax (words appearing once)"""
+
+
+from src.partA.config import CACHE_DIR, LANGUAGES, OPTIONS
+from src.partA.cache_io import load_tokens
 from collections import Counter
 import powerlaw
 import numpy as np

@@ -1,10 +1,12 @@
+"""Computes α by least squares, plots rank against frequency, and makes the corpus statistics table"""
+
 from collections import Counter
 import matplotlib.pyplot as plt
 from pathlib import Path
 import pandas as pd
 from collections import Counter
-from config import LANGUAGES , OPTIONS
-from cache_io import load_tokens
+from src.partA.config import LANGUAGES , OPTIONS
+from src.partA.cache_io import load_tokens
 import numpy as np
 from scipy.stats import linregress
 

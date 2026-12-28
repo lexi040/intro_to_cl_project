@@ -5,8 +5,8 @@ tokens, for every tokenization scheme. Saves them as {language}_bigram_{scheme}.
 
 import json
 import random
-from config import CACHE_DIR, SEED, LANGUAGES
-from cache_io import load_tokens, save_tokens
+from src.partA.config import CACHE_DIR, SEED, LANGUAGES
+from src.partA.cache_io import load_tokens, save_tokens
 
 
 def build_bigram_table(verses):

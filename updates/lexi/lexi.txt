@@ -26,3 +26,17 @@ https://github.com/google/sentencepiece/blob/master/python/tokenizer_comparison_
 
 bpe droput night be needed later
 https://sentencepiece.org/concept/bpe-dropout/
+
+
+
+- play around with the seed for bootstrapping, according to lit An intro to bootstrapping ~1000 sample size for estimating confidence intervals
+- test(not prove) if distribution is a powerlaw by comparing it to a lognormal distribution 
+- verses (from F, unknown)  →  count tokens  →  counts (power law?)  →  α
+- for question 1 (languages vs. tokenizations)
+- for question 2, compare the between-language spread for BPE with that for spacy and whitespace
+- for question 3, compare real, bigram and random α, and plot their rank-frequency curves together
+- rmax comparison resampling verses changes which rare words appear and how often, a fit over all words includes that long tail, so the resampled α
+ can shift away from the original, cutting at 500 leaves the tail out, so there's less to shift
+- run rmax_comparison for all other languages 
+- 500 as rmax needs better justification 
+- choose maybe after comparing all languages and tokenization methods and recheck sample size

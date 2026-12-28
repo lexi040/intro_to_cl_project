@@ -1,9 +1,9 @@
-from data_processing import read_bible, align_verses
+from src.partA.data_processing import read_bible, align_verses
 from transformers import AutoTokenizer
-from config import XLMR_MODEL
+from src.partA.config import XLMR_MODEL
 import json
-from config import CACHE_DIR, LANGUAGES
-from analysis import get_word_frequencies, plot_zipf
+from src.partA.config import CACHE_DIR, LANGUAGES
+from src.partA.analysis import get_word_frequencies, plot_zipf
 
 def save_tokens(language, scheme, per_verse_lists):
     path = CACHE_DIR / f"{language}_{scheme}.json"

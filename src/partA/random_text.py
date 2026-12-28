@@ -1,10 +1,10 @@
 import random
 from collections import Counter
-from config import LANGUAGES, OPTIONS, BPE_VOCAB_SIZES, SEED, CACHE_DIR
-from cache_io import load_tokens, save_tokens
-from tokenize_ws_spacy import tokenize_ws_raw, tokenize_ws_lower, tokenize_spacy
-from tokenize_xlmr import tokenize_xlmr                 # adjust to real module name
-from bpe_tokenization import train_bpe, tokenize_bpe    # adjust to Lexi's file name
+from src.partA.config import LANGUAGES, OPTIONS, BPE_VOCAB_SIZES, SEED, CACHE_DIR
+from src.partA.cache_io import load_tokens, save_tokens
+from src.partA.tokenize_ws_spacy import tokenize_ws_raw, tokenize_ws_lower, tokenize_spacy
+from src.partA.tokenize_xlmr import tokenize_xlmr                 # adjust to real module name
+from src.partA.bpe_tokenization import train_bpe, tokenize_bpe    # adjust to Lexi's file name
 
 
 MODEL_DIR = CACHE_DIR / "spm_models"             # same dir Lexi uses

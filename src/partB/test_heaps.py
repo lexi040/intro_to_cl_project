@@ -3,8 +3,8 @@ Test 2: the Heaps curve must never go down and must end at the vocabulary size.
 
 """
 
-from brown_loader import brown_docs
-from heaps import heaps
+from src.partB.brown_loader import brown_docs
+from src.partB.heaps import heaps
 
 
 def check_curve(docs, step):

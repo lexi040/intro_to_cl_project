@@ -9,7 +9,7 @@ per language. Error bars are the bootstrap 95% confidence intervals.
 
 import pandas as pd
 import matplotlib.pyplot as plt
-from config import LANGUAGES, BPE_VOCAB_SIZES, CACHE_DIR, FIG_DIR
+from src.partA.config import LANGUAGES, BPE_VOCAB_SIZES, CACHE_DIR, FIG_DIR
 
 # one color and one marker per language, so lines can be told apart
 # even without color (print, colorblind readers)

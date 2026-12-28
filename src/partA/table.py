@@ -6,10 +6,10 @@ Run from the project root (after both bootstrap runs): python src/table.py
 """
 
 import pandas as pd
-from config import LANGUAGES, OPTIONS, CACHE_DIR
-from cache_io import load_tokens
-from analysis import a2_counts
-from bootstrap import BASELINES
+from src.partA.config import LANGUAGES, OPTIONS, CACHE_DIR
+from src.partA.cache_io import load_tokens
+from src.partA.analysis import a2_counts
+from src.partA.bootstrap import BASELINES
 
 if __name__ == "__main__":
     # corpus statistics (N, V, hapax) for every language x scheme

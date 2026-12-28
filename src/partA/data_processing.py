@@ -1,7 +1,7 @@
 from pathlib import Path
 import re
 import xml.etree.ElementTree as ET
-from config import DATA_DIR, LANGUAGES
+from src.partA.config import DATA_DIR, LANGUAGES
 
 #currently parses 
 

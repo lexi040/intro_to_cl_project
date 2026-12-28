@@ -1,6 +1,6 @@
 import random
-from cache_io import load_tokens
-from bootstrap import bootstrap_alpha, ls_fit
+from src.partA.cache_io import load_tokens
+from src.partA.bootstrap import bootstrap_alpha, ls_fit
 
 verses= load_tokens("en", "ws_raw")
 for seed in [42, 1, 2, 3, 11, 150, 1000, 73]:
