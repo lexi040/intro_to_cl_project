@@ -34,3 +34,6 @@ XLMR_MODEL = "FacebookAI/xlm-roberta-base"
 
 for d in (CACHE_DIR, FIG_DIR):
     d.mkdir(exist_ok=True)
+
+RMAX = 500
+N_BOOT = 1000

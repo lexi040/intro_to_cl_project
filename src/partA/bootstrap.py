@@ -34,7 +34,7 @@ RMAX = 500
 BASELINES = ([f"bigram_{s}" for s in ["spacy", "xlmr", "bpe2000", "bpe8000", "bpe32000"]]
              + [f"random_{s}" for s in OPTIONS])
 
-
+#a resampled verse list wont have the exact same token count as the original corpus which can shift counts, xmin and mle_fit
 def resample(verses):
     """
     Draws verses at random, with replacement (one bootstrap sample).
@@ -117,6 +117,7 @@ def bootstrap_alpha(verses, fit_fn, n_boot=1000):
     return np.percentile(alphas, [2.5, 97.5])
 
 
+
 if __name__ == "__main__":
     N_BOOT = 1000
     rows = []
@@ -137,6 +138,7 @@ if __name__ == "__main__":
 
             # least squares: alpha on the full corpus + 95% CI
             # same random draws for every combination, so results are reproducible
+            #might actually be redundant?
             random.seed(SEED)
             alpha = ls_fit(verses)
             low, high = bootstrap_alpha(verses, ls_fit, n_boot=N_BOOT)

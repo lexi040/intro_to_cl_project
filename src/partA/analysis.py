@@ -4,7 +4,6 @@ from collections import Counter
 import matplotlib.pyplot as plt
 from pathlib import Path
 import pandas as pd
-from collections import Counter
 from src.partA.config import LANGUAGES , OPTIONS, FIG_DIR
 from src.partA.cache_io import load_tokens
 import numpy as np
@@ -27,7 +26,7 @@ def plot_zipf(rank_frequency_distribution, language, sp = False, size = None):
     plt.figure(figsize=(7, 7))
     for scheme_name, tokens in rank_frequency_distribution.items():
         #switched order of check first if the list is empty then check if the first element is a string to avoid IndexError
-        if isinstance(tokens, list) and isinstance(tokens[0], str):
+        if isinstance(tokens, list) and len(tokens) > 0 and isinstance(tokens[0], str):
             dist = get_word_frequencies(tokens)
         else:
             dist = tokens

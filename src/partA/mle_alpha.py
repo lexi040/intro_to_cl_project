@@ -28,7 +28,8 @@ def mle_alpha(language, scheme):
         "language": language, "scheme": scheme,
         "gamma": gamma, "xmin": xmin, "alpha": alpha_zipf,
         "N": n_tokens, "V": vocab_size,
-        "hapax": hapax, "hapax_prop": hapax / vocab_size,
+        "hapax": hapax, 
+        "hapax_prop": hapax / vocab_size if vocab_size > 0 else None, #fixed ZeroDivisionError 
     }
 
 if __name__ == "__main__":
