@@ -124,3 +124,10 @@ Where I used ai:
 
 Where I used ai:
 -Guide while writing the lognormal test, claude taught me step by step how to write heaps problems.
+
+30 December 2026
+- Added comments to my files in part A and part B (what the code does, why we chose it, results, problems). No code changed.
+- Fixed old run commands in the comments.
+
+Where I used ai:
+-Organising and translating (Turkish to English) my personal notes, answers and comments and fitting them into a fixed template and checking them. 

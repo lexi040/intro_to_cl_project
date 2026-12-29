@@ -10,8 +10,8 @@ The fit function is passed as a parameter, so the same bootstrap works for
 both alpha methods: least squares (ls_fit) and MLE (mle_fit).
 
 Run from the project root:
-    python src/bootstrap.py              -> real texts     -> cache/bootstrap_alpha.csv
-    python src/bootstrap.py baselines    -> baseline texts -> cache/bootstrap_baselines.csv
+    python3 -m src.partA.bootstrap             -> real texts     -> cache/bootstrap_alpha.csv
+    python3 -m src.partA.bootstrap baselines    -> baseline texts -> cache/bootstrap_baselines.csv
 """
 
 import random
@@ -165,6 +165,29 @@ if __name__ == "__main__":
                          "xmin", "mle_alpha", "mle_low", "mle_high"])  # header
         writer.writerows(rows)                                         # one row per combination
     print("saved", out_file)
+
+#why bootstrap?
+#we have only one bible per language, so we can't see directly how much alpha would change with another text
+#so we imitate other bibles: we draw 7,446 verses at random with replacement, compute alpha and repeat this 1000 times
+#then we drop the 25 smallest and the 25 largest alphas, the rest is the 95% interval
+
+#why whole verses and not single words?
+#the project pdf asks for bootstrap over verses, and this keeps the words of a verse together
+
+#why do we choose xmin again in every resample?
+#because xmin is also an estimate, this way its uncertainty is part of the interval
+#i first tried it with a fixed xmin and it was also biased
+
+#which estimate do we trust, least squares or MLE?
+#least squares with rmax 500: alpha is inside its own interval in 35/35 cases and the intervals are narrow (0.009-0.018)
+#MLE: inside in only 21/35 in my run (20/35 in lexi's run)
+#in my run all 14 misses have xmin 7 or less, so there MLE depends on rare words
+#and rare words change the most when we resample: if a word occurs once and its verse is drawn twice, it now occurs twice
+#when xmin is 18 or more MLE is always inside, but the interval is about ten times wider (around 0.15)
+#what we decided: least squares with rmax 500 as the main result, and we also report MLE
+
+#potential problem: this shows that least squares is more stable for our data, not that it gives the true alpha
+#potential problem: alpha is always in the upper half of its interval, so there is a small bias
 
 """
 compile log

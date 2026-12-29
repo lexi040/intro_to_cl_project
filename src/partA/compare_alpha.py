@@ -31,6 +31,23 @@ tok_no_tr = no_tr.max(axis=1) - no_tr.min(axis=1)
 print("mean between languages, no Turkish:", round(lang_no_tr.mean(), 3))
 print("mean between tokenizations, no Turkish:", round(tok_no_tr.mean(), 3))
 
+#question: does alpha change more between languages or between tokenizations?
+#between languages: 0.305 on average (highest - lowest language, for the same tokenizer)
+#between tokenizations: 0.217 on average (highest - lowest tokenizer, for the same language)
+#so it changes more between languages, but a large part of this comes from turkish
+#without turkish it is 0.156 and 0.207, which to me means the two effects are about the same size
+#these are the numbers from my run, in the log below lexi's run gives almost the same (0.306 and 0.217, 0.156 and 0.206)
+
+#english is always the highest, finnish the second lowest and turkish the lowest
+#french and german are close and sometimes switch places
+
+#for which language does the tokenizer matter most?
+#finnish (0.28) and turkish (0.26) the most, english (0.16) the least
+#in finnish and turkish one word can have many suffixes, so every form is a separate type (ev, evde, evlerimizden)
+#subword tokenizers cut these forms into shared pieces, so the tokenizer seems to matter more for these languages
+
+#potential problem: highest - lowest uses only the two extreme values, so one language like turkish can change it a lot
+#potential problem: we have only 5 languages, so we can't generalise too much
 
 """
 compilation log
