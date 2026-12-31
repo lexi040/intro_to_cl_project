@@ -7,7 +7,7 @@ on a log-log scale, one panel per language, side by side in one figure.
 A straight line on a log-log plot means the data follows Zipf's law.
 
 Output: figures/overlay_all.png
-Run from the project root: python src/figures.py
+Run from the project root: python3 -m src.partA.figures
 """
 
 from collections import Counter
@@ -61,3 +61,15 @@ if __name__ == "__main__":
     # dpi=150 for a sharper image, bbox_inches="tight" trims extra white space
     plt.savefig(FIG_DIR / "overlay_all.png", dpi=150, bbox_inches="tight")
     print("saved")
+
+
+#how to read the figure: left = most frequent words, right = rare words. a steeper line means a bigger alpha
+
+#what did we find?
+#all curves look roughly straight, so they are close to zipf, but not exactly
+#at the right end there are flat steps: many rare words have the same count (1, 2, 3...)
+#bpe2000 stops early because it has only about 2000 different pieces
+
+#potential problem: a straight line on a log-log plot is not a proof of a power law, a lognormal can look almost the same
+#that's why we also have lognormal_test.py
+#potential problem: rank and frequency come from the same counts, so the curve goes down even by chance (Piantadosi, 2014)

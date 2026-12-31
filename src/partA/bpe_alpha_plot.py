@@ -58,3 +58,24 @@ if __name__ == "__main__":
     fig.tight_layout()
     fig.savefig(FIG_DIR / "bpe_alpha.png", dpi=150)
     print("saved")
+
+
+#what did we find? (least squares alpha)
+#      2000    8000    32000
+#en   0.948   1.104   1.108
+#fr   0.911   1.062   1.090
+#de   0.873   1.062   1.077
+#fi   0.734   0.897   1.017
+#tr   0.625   0.733   0.881
+#alpha goes up in every language when the vocabulary grows
+
+#why?
+#with 2000 pieces the words are cut into small pieces that are all used a lot, so the curve is flatter
+#with 32000 many whole words stay in one piece, so there are frequent and rare pieces again, like with real words
+
+#does bpe make the languages more alike? (highest alpha - lowest alpha)
+#bpe2000 0.323, bpe8000 0.370, bpe32000 0.226. for comparison ws_raw is 0.309 and spacy is 0.291
+#so only bpe32000 brings the languages closer, the smaller ones don't
+
+#potential problem: we have only three sizes, so we don't know what happens between them
+#potential problem: these are the numbers from my run, lexi's bpe numbers are a tiny bit different (max 0.003)
